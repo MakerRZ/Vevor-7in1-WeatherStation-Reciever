@@ -1,5 +1,3 @@
-# Vevor-7in1-Reciever-Test
-
 # Vevor 7-in-1 Weather Station Reciever
 
 An ESPHome external component that decodes the 868/915 MHz FSK telegrams sent by
@@ -44,9 +42,10 @@ For this project you need 2 modules:
 
    Caution once again:
 
-    You need a CC1101 module for the 868 MHz band with an 868 MHz antenna (915 MHz for US stations). The 433 MHz modules that dominate search results will not work!!! The band matters, and so does the antenna!
+> [!CAUTION]
+> You need a CC1101 module for the 868 MHz band with an 868 MHz antenna (915 MHz for US stations). The 433 MHz modules that dominate search results will not work!!! The band matters, and so does the antenna!
 
-2) ESP32-Board
+3) ESP32-Board
 
     An ESP32-C3 is proven to work - but every ESP32 board should do the job. Consider the ESP32-C6 if you plan to transmit the values over Zigbee or Thread in addition.
 
