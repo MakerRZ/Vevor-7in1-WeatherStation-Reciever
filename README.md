@@ -21,7 +21,7 @@ Input comes from a CC1101 in packet mode (recommended) or from
 | `wind_speed` | sensor | km/h |
 | `wind_gust` | sensor | km/h |
 | `wind_direction` | sensor | ° |
-| `rain` | sensor | mm (total increasing, wraps at 15 209.8 mm) |
+| `rain` | sensor | mm |
 | `uv_index` | sensor | index |
 | `illuminance` | sensor | lx |
 | `battery_low` | binary sensor | — |
