@@ -82,7 +82,7 @@ Packet mode needs ESPHome **2026.2 or newer**.
 ```yaml
 
 external_components:
-  - source: github://parrel/esphome-vevor-7in1@main
+  - source: github://MakerRZ/Vevor-7in1-WeatherStation-Reciever@main
     components: [vevor_decoder]
 
 spi:
