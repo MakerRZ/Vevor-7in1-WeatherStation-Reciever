@@ -230,7 +230,7 @@ interval:
 # --------------------------------------------------
 
 external_components:
-  - source: github://parrel/esphome-vevor-7in1@main
+  - source: github.com/MakerRZ/Vevor-7in1-WeatherStation-Reciever@main
     components: [vevor_decoder]
 
 spi:
