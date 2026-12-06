@@ -230,8 +230,9 @@ interval:
 # --------------------------------------------------
 
 external_components:
-  - source: github.com/MakerRZ/Vevor-7in1-WeatherStation-Reciever@main
+  - source: github://MakerRZ/Vevor-7in1-WeatherStation-Reciever@main
     components: [vevor_decoder]
+    refresh: 0s
 
 spi:
   clk_pin: GPIO4
